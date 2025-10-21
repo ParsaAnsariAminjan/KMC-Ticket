@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\context\\kmc_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\context\\kmc_dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Parsa\\Desktop\\New folder\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020175933_UserTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:KMC-Ticket\\Migrations\\20251020175933_UserTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|c:\\users\\parsa\\desktop\\projects\\importexceldata\\kmc-ticket\\kmc-ticket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24969BAF-8636-4355-8A4C-21070860DF33}|KMC-Ticket\\KMC-Ticket.csproj|solutionrelative:kmc-ticket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251020200004_UserTable1.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs",
+              "RelativeToolTip": "KMC-Ticket\\Migrations\\20251020200004_UserTable1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:00:04.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\New folder\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\New folder\\appsettings.json",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\New folder\\appsettings.json",
+              "RelativeToolTip": "..\\..\\..\\New folder\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T19:20:59.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "loginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\ViewModels\\loginViewModel.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\ViewModels\\loginViewModel.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\ViewModels\\loginViewModel.cs",
+              "RelativeToolTip": "KMC-Ticket\\ViewModels\\loginViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:12:00.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "KMC-Ticket\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "KMC-Ticket\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-20T18:27:51.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Home\\login.cshtml",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Views\\Home\\login.cshtml",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Home\\login.cshtml",
+              "RelativeToolTip": "KMC-Ticket\\Views\\Home\\login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:20:34.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "KMC-Ticket\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:08:39.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "KMC-Ticket\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:01:50.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "KMC-Ticket\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAjwEsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:00:09.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251020175933_UserTable.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020175933_UserTable.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Migrations\\20251020175933_UserTable.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Migrations\\20251020175933_UserTable.cs",
+              "RelativeToolTip": "KMC-Ticket\\Migrations\\20251020175933_UserTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:59:33.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Models\\Users.cs",
+              "RelativeToolTip": "KMC-Ticket\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:54:17.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\appsettings.json",
+              "RelativeDocumentMoniker": "KMC-Ticket\\appsettings.json",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\appsettings.json",
+              "RelativeToolTip": "KMC-Ticket\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T17:48:38.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Program.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Program.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Program.cs",
+              "RelativeToolTip": "KMC-Ticket\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:44:28.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KMC_Dbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Context\\KMC_Dbcontext.cs",
+              "RelativeDocumentMoniker": "KMC-Ticket\\Context\\KMC_Dbcontext.cs",
+              "ToolTip": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\KMC-Ticket\\KMC-Ticket\\Context\\KMC_Dbcontext.cs",
+              "RelativeToolTip": "KMC-Ticket\\Context\\KMC_Dbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:45:35.87Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

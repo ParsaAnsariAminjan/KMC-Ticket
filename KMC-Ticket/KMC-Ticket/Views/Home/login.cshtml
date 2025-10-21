@@ -1,0 +1,31 @@
+﻿@using KMC_Ticket.ViewModels
+@{
+    ViewData["Title"] = "Login";
+   @model loginViewModel;
+}
+
+
+<div id="form">
+    <form asp-controller="Home" asp-action="login" method="post">
+@*         <input type="hidden" name="__RequestVerificationToken" value="@Antiforgery.GetAndStoreTokens(HttpContext).RequestToken" /> *@
+        <div  class="mb-3">
+            <label for="username" class="form-label">نام کاربری</label>
+            <input type="text" class="form-control" id="username" name="username" asp-for="UserName"/>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">رمز عبور</label>
+            <input type="password" class="form-control" id="password" name="password" asp-for="Password"/>
+        </div>
+        <button type="submit" class="btn btn-primary">ورود</button>
+
+
+
+
+
+    </form>
+
+
+
+
+
+</div>

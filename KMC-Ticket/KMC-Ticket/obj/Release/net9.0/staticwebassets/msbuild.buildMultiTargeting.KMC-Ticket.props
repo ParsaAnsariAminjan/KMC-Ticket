@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\KMC-Ticket.props" />
+</Project>
